@@ -1,0 +1,516 @@
+{
+  "schema": "tavernweave/uniphone-extension-payload/v4",
+  "extensionId": "ST-UniPhone-Chaos",
+  "version": "0.17.1",
+  "buildLabel": "混沌造物 0.17.1 / UP 1.2.8",
+  "builtAt": "2026-12-20",
+  "modular": true,
+  "shellApiVersion": 2,
+  "appCount": 29,
+  "phoneBytes": 2378644,
+  "phoneSha256": "8b9f86201049adf657b65ed08ab721fcebf9d05b13a1e27235d9decd8db442fc",
+  "shellBytes": 906086,
+  "shellSha256": "d2bb8c31168d6c9875f813f8c38c14889544c451dd28032bccc28b06d1233127",
+  "mediaBytes": 21309,
+  "mediaSha256": "7eeee73e8d91fcfdd6472ffd649f8b601140e01b16a7ffc3d63ff4bd24433a8b",
+  "zodSchemaBytes": 27884,
+  "zodSchemaSha256": "640c7c57d0b9ceb1d455a03419a03d67665d02bf92d30f8a049c76df585b35e1",
+  "orbBytes": 29274,
+  "orbSha256": "405dc8b5cf8cc93670975aa849315422ec5cd71b2558dc5db1520605003132ab",
+  "modulesSha256": "181bbf6deaa6ec02caa30ab1d2b743bd1d84bc01fae528ef622d14c395c26cf3",
+  "availableModules": [
+    "bubble",
+    "options",
+    "dice",
+    "varbar",
+    "memory"
+  ],
+  "appHashes": {
+    "me": "6680e2a8b9ab",
+    "ch": "96d9695d72e3",
+    "hx": "deda06d9748f",
+    "st": "004af46b08db",
+    "zc": "17777c0680ca",
+    "home": "84317ab653ef",
+    "vehicle": "11be0906b8b6",
+    "dz": "81b3b2970326",
+    "fm": "3bde5fe5b8bd",
+    "bd": "52b728692e25",
+    "news": "d851f4de3832",
+    "memory": "3460b8af98e1",
+    "shop": "c6d618e21f3c",
+    "quests": "44cca37af343",
+    "world": "0ab285e5f491",
+    "work": "d6c7621c65e1",
+    "music": "3a88fcc2701c",
+    "summon": "d131c0f8f71b",
+    "rules": "26c1ad091489",
+    "wardrobe": "fefd21fa17a7",
+    "ga": "7bc8591d3b17",
+    "zb": "0975340b5865",
+    "nr": "4d56074f881d",
+    "ep": "f3e8e21bf983",
+    "mk": "994eb2267055",
+    "dn": "79987c76661d",
+    "paint": "d32cb3faff42",
+    "diy": "8fb3da1c5934",
+    "cheat": "0b53d7be2f34"
+  },
+  "appCatalog": [
+    {
+      "id": "me",
+      "name": "自身",
+      "impl": "contract",
+      "hash": "6680e2a8b9ab",
+      "minShellApi": 1,
+      "hasCss": false,
+      "jsBytes": 10589,
+      "cssBytes": 0
+    },
+    {
+      "id": "ch",
+      "name": "角色档案",
+      "impl": "contract",
+      "hash": "96d9695d72e3",
+      "minShellApi": 1,
+      "hasCss": false,
+      "jsBytes": 15779,
+      "cssBytes": 0
+    },
+    {
+      "id": "hx",
+      "name": "幽讯",
+      "impl": "contract",
+      "hash": "deda06d9748f",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 68731,
+      "cssBytes": 19409
+    },
+    {
+      "id": "st",
+      "name": "设置",
+      "impl": "contract",
+      "hash": "004af46b08db",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 13049,
+      "cssBytes": 11630
+    },
+    {
+      "id": "zc",
+      "name": "资产",
+      "impl": "contract",
+      "hash": "17777c0680ca",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 14477,
+      "cssBytes": 8008
+    },
+    {
+      "id": "home",
+      "name": "居所",
+      "impl": "contract",
+      "hash": "84317ab653ef",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 10471,
+      "cssBytes": 7353
+    },
+    {
+      "id": "vehicle",
+      "name": "载具",
+      "impl": "contract",
+      "hash": "11be0906b8b6",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 15770,
+      "cssBytes": 7424
+    },
+    {
+      "id": "dz",
+      "name": "锻造",
+      "impl": "contract",
+      "hash": "81b3b2970326",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 14967,
+      "cssBytes": 6191
+    },
+    {
+      "id": "fm",
+      "name": "论坛",
+      "impl": "contract",
+      "hash": "3bde5fe5b8bd",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 50426,
+      "cssBytes": 11620
+    },
+    {
+      "id": "bd",
+      "name": "编队",
+      "impl": "contract",
+      "hash": "52b728692e25",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 6628,
+      "cssBytes": 4761
+    },
+    {
+      "id": "news",
+      "name": "新闻",
+      "impl": "contract",
+      "hash": "d851f4de3832",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 7766,
+      "cssBytes": 4887
+    },
+    {
+      "id": "memory",
+      "name": "近期事件",
+      "impl": "contract",
+      "hash": "3460b8af98e1",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 32668,
+      "cssBytes": 10317
+    },
+    {
+      "id": "shop",
+      "name": "系统商店",
+      "impl": "contract",
+      "hash": "c6d618e21f3c",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 37378,
+      "cssBytes": 11020
+    },
+    {
+      "id": "quests",
+      "name": "任务",
+      "impl": "contract",
+      "hash": "44cca37af343",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 32775,
+      "cssBytes": 8761
+    },
+    {
+      "id": "world",
+      "name": "世界",
+      "impl": "contract",
+      "hash": "0ab285e5f491",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 5922,
+      "cssBytes": 5011
+    },
+    {
+      "id": "work",
+      "name": "创意工坊",
+      "impl": "contract",
+      "hash": "d6c7621c65e1",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 168111,
+      "cssBytes": 25376
+    },
+    {
+      "id": "music",
+      "name": "电台",
+      "impl": "contract",
+      "hash": "3a88fcc2701c",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 53919,
+      "cssBytes": 15376
+    },
+    {
+      "id": "summon",
+      "name": "抽卡与召唤",
+      "impl": "contract",
+      "hash": "d131c0f8f71b",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 88201,
+      "cssBytes": 17330
+    },
+    {
+      "id": "rules",
+      "name": "规则变化",
+      "impl": "contract",
+      "hash": "26c1ad091489",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 4369,
+      "cssBytes": 2843
+    },
+    {
+      "id": "wardrobe",
+      "name": "衣柜",
+      "impl": "contract",
+      "hash": "fefd21fa17a7",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 78243,
+      "cssBytes": 19546
+    },
+    {
+      "id": "ga",
+      "name": "相册",
+      "impl": "contract",
+      "hash": "7bc8591d3b17",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 25173,
+      "cssBytes": 6633
+    },
+    {
+      "id": "zb",
+      "name": "直播",
+      "impl": "contract",
+      "hash": "0975340b5865",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 54068,
+      "cssBytes": 13471
+    },
+    {
+      "id": "nr",
+      "name": "星探",
+      "impl": "contract",
+      "hash": "4d56074f881d",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 103367,
+      "cssBytes": 15495
+    },
+    {
+      "id": "ep",
+      "name": "ero power",
+      "impl": "contract",
+      "hash": "f3e8e21bf983",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 9430,
+      "cssBytes": 4390
+    },
+    {
+      "id": "mk",
+      "name": "网购",
+      "impl": "contract",
+      "hash": "994eb2267055",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 39296,
+      "cssBytes": 9031
+    },
+    {
+      "id": "dn",
+      "name": "dark net",
+      "impl": "contract",
+      "hash": "79987c76661d",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 48870,
+      "cssBytes": 12879
+    },
+    {
+      "id": "paint",
+      "name": "AI 绘坊",
+      "impl": "contract",
+      "hash": "d32cb3faff42",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 95302,
+      "cssBytes": 26755
+    },
+    {
+      "id": "diy",
+      "name": "DIY 工坊",
+      "impl": "contract",
+      "hash": "8fb3da1c5934",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 67533,
+      "cssBytes": 15204
+    },
+    {
+      "id": "cheat",
+      "name": "金手指",
+      "impl": "contract",
+      "hash": "0b53d7be2f34",
+      "minShellApi": 1,
+      "hasCss": true,
+      "jsBytes": 703,
+      "cssBytes": 7202
+    }
+  ],
+  "scriptHashes": {
+    "tw-uniphone-zod-schema": "640c7c57d0b9",
+    "tw-uniphone-mvu-global": "5ad7a96dcaf0",
+    "tw-uniphone-mvu-cn": "f2f063634d17",
+    "tw-uniphone-media-service": "7eeee73e8d91",
+    "tw-uniphone-launcher": "c743e0833ebb",
+    "tw-uniphone-orb": "41cf3fd1d1ee",
+    "tw-uniphone-media-library": "d9e6961315b2",
+    "tw-uniphone-avatar-bubble": "e3acd95a3ef8",
+    "tw-uniphone-options-bridge": "9859bfeeb445",
+    "tw-uniphone-dice-bridge": "126f7dc50286",
+    "tw-uniphone-var-toolbox": "b2360588a4eb"
+  },
+  "scriptCatalog": [
+    {
+      "id": "tw-uniphone-zod-schema",
+      "name": "[UniPhone·MVU] UniPhone Zod Schema",
+      "scope": "core",
+      "hash": "640c7c57d0b9"
+    },
+    {
+      "id": "tw-uniphone-mvu-global",
+      "name": "[UniPhone·MVU] MVU Zod 脚本（国外使用·自动切国内镜像）",
+      "scope": "core",
+      "hash": "5ad7a96dcaf0"
+    },
+    {
+      "id": "tw-uniphone-mvu-cn",
+      "name": "[UniPhone·MVU] MVU Zod 脚本（国内镜像备用）",
+      "scope": "core",
+      "hash": "f2f063634d17"
+    },
+    {
+      "id": "tw-uniphone-media-service",
+      "name": "[UniPhone] 媒体存储与本机图库服务",
+      "scope": "core",
+      "hash": "7eeee73e8d91"
+    },
+    {
+      "id": "tw-uniphone-launcher",
+      "name": "[UniPhone] 通用小手机启动器 (UniPhone v1.2.8)",
+      "scope": "core",
+      "hash": "c743e0833ebb"
+    },
+    {
+      "id": "tw-uniphone-orb",
+      "name": "[UniPhone] 动态轮盘悬浮球",
+      "scope": "core",
+      "hash": "41cf3fd1d1ee"
+    },
+    {
+      "id": "tw-uniphone-media-library",
+      "name": "[UniPhone] 气泡与音频本地媒体库",
+      "scope": "bubble",
+      "hash": "d9e6961315b2"
+    },
+    {
+      "id": "tw-uniphone-avatar-bubble",
+      "name": "[UniPhone] 对话头像气泡与皮肤管理",
+      "scope": "bubble",
+      "hash": "e3acd95a3ef8"
+    },
+    {
+      "id": "tw-uniphone-options-bridge",
+      "name": "[UniPhone] 行动选项与骰子楼层交互桥",
+      "scope": "options",
+      "hash": "9859bfeeb445"
+    },
+    {
+      "id": "tw-uniphone-dice-bridge",
+      "name": "[UniPhone] 掷骰面板样式与楼层水合",
+      "scope": "dice",
+      "hash": "126f7dc50286"
+    },
+    {
+      "id": "tw-uniphone-var-toolbox",
+      "name": "[UniPhone] 变量更新栏与万金油工具箱",
+      "scope": "varbar",
+      "hash": "b2360588a4eb"
+    }
+  ],
+  "scripts": [
+    {
+      "id": "tw-uniphone-zod-schema",
+      "name": "[UniPhone·MVU] UniPhone Zod Schema"
+    },
+    {
+      "id": "tw-uniphone-mvu-global",
+      "name": "[UniPhone·MVU] MVU Zod 脚本（国外使用·自动切国内镜像）"
+    },
+    {
+      "id": "tw-uniphone-mvu-cn",
+      "name": "[UniPhone·MVU] MVU Zod 脚本（国内镜像备用）"
+    },
+    {
+      "id": "tw-uniphone-media-service",
+      "name": "[UniPhone] 媒体存储与本机图库服务"
+    },
+    {
+      "id": "tw-uniphone-launcher",
+      "name": "[UniPhone] 通用小手机启动器 (UniPhone v1.2.8)"
+    },
+    {
+      "id": "tw-uniphone-orb",
+      "name": "[UniPhone] 动态轮盘悬浮球"
+    }
+  ],
+  "projectFiles": {
+    "apps/me.js": "8f1027f75c8425fdfc75161e6845ca4171e4a860b3e464a27fe84ad224eab2e8",
+    "apps/ch.js": "c389ee9ce20134c4b6003de9a24b212758b7c9f796bf09bc0603ff25b002d7aa",
+    "apps/hx.js": "1905eefc2ad8ea1c51d65ffccca6e1c93d1d27a57ebfae626da9830b2b71c76e",
+    "apps/hx.css": "a7500c5906757fbbfffcea13ce66911b093dab3d63dd07c436bdcb256f57a0c9",
+    "apps/st.js": "aa98419cf5e7c00f76c53396f855a0b8f3fb83316d7442537503af089e97ff67",
+    "apps/st.css": "b18d384758354dd5f800e2612db14a9e208010e2c8be06894ac3e73e7f112a3e",
+    "apps/zc.js": "835c495c621e65587e644fa0308b5760eb883341ac6cdadeb0690b9b831fcca0",
+    "apps/zc.css": "73cd3b25f268118651ba7d86e3177a27e403b86a7b003dc8a7fa3cf001f070a5",
+    "apps/home.js": "bcfcdb3f9fd632058682bb088eb4554c01723a1a970f82493244216061dee5f3",
+    "apps/home.css": "6c559d4b778c02b321d6153f199ec550af2a16d940f71ed1f7006f2dd03231e7",
+    "apps/vehicle.js": "d111a7e3475e4a6a994f10f99aa2ed8e5a605b4524b3eb51f23978dddff88ad3",
+    "apps/vehicle.css": "f1a5e13b8820123c1e254508bea85208ea77f55e12fdbb91a169e07e7005e434",
+    "apps/dz.js": "88c461ea756a71596b5fb224ac0d1e0d3fa1f6acbc465bfbd7c1cd9eb2e6cfd9",
+    "apps/dz.css": "59938fd6eac113d35d6a85c0a5bf32c2890fe08befd37c1f6feb854f00ae45fe",
+    "apps/fm.js": "91dbaf5b59e30aff951015c300bf5c86a9d05ac148b0750a97a0b946b3bc373d",
+    "apps/fm.css": "9f6eddd2ad15768b7d4fc29d0f68c659c3ce8d2c1ec3de28fecde697841e664d",
+    "apps/bd.js": "b381b741179cef36099f804b83409fb38e97668097907acdfd096b81e1547028",
+    "apps/bd.css": "93592385566fbc6076115ed7ef6d92648d5153635312667bf261c5988924e8e0",
+    "apps/news.js": "86287f60daeaf157155428e3cd89827ac6673d8abc67728c42796cb88ee2d814",
+    "apps/news.css": "87362885828f6b6d76b3f8853ed81690fa4f86b952b8ae3ab19d6698dade43fa",
+    "apps/memory.js": "d1957926ec733204ae88476aabd3bda7fd9bb21a32fe39c25715f40877535b8a",
+    "apps/memory.css": "4f55183dfaf029550cb2061446c9360230a1428ec4b7e092f152b80e60167aa4",
+    "apps/shop.js": "83b885f56c8354ba6799bfcd890963c818b9a2f4b864ca52e865006bb3e7077a",
+    "apps/shop.css": "150eb08b8e48b47b064f31023e6d85d4cb0080178244beda5f04725a2a1cab6a",
+    "apps/quests.js": "f57cb9c43c6d4959e387a1acb934435d5b88e91948cb85af34635ef9a2be4a04",
+    "apps/quests.css": "19983492b61bb0bfe90653c76d0d78b55aa6948e1c2969115f888e0927f5db5e",
+    "apps/world.js": "b7e5daaf6dbf586a4a4ffad501d2e73c15a5c4708ed831efe5f1add907a63de0",
+    "apps/world.css": "c0d5990f67fb6e24a87b92c1d639ca94e28de92351afeb70f8f6feb58a92a239",
+    "apps/work.js": "137f2ee7f0c181a8ed391e1aa34613e3a3f2f752623c9b13b18f1ce51a7eb22c",
+    "apps/work.css": "cb248d33ee7333b576de0377c43320bc04f5915a4b4049f8d22c5f01c2333fee",
+    "apps/music.js": "2ca02b7f6bdfab611edefdec95955bad351fdb98ff60672f582fd7c072714b9b",
+    "apps/music.css": "78b513766973b120ed6753ce980a5cdc68cd9ad0eefb5f5c4daa19a2638b5ad0",
+    "apps/summon.js": "9c83e9f49f9b7fe1e44e157b7d54f739bc9f9f682c55cbad9390b51af3dd0d1e",
+    "apps/summon.css": "04256c5a8c0451a86b0578b465026ef21fbe188bdcb3b92ee922040c9caa5fee",
+    "apps/rules.js": "1b7ebc2a6aa36126118d9122e4a36f5745314b56474413f518da56611e08d4f7",
+    "apps/rules.css": "e213ee1575d7c94d1c3569b16aabc77a3ecbe553acd0f13555fe4a791d392df4",
+    "apps/wardrobe.js": "0af2b4772be7fdc121058150aa3eb046cdae858549daa1d751a41bba5f952b5a",
+    "apps/wardrobe.css": "9f7b6f11e5d3e2aede9f70c74bc36631a060529e4c1f4539d12a86e7d297396a",
+    "apps/ga.js": "42b8bceb7ee4786c9986d41039daaa9899422a0d8e581f77b4dfc9e3bed89776",
+    "apps/ga.css": "dab8a19aed3cf53cc33ea1ddd5152a4f252aaa358bfd215f97bc142fe2492f11",
+    "apps/zb.js": "3d8f1d56898df4cbc19014d90270cae6d8e79a118c2c6c1c671d3f1e84e0bf1f",
+    "apps/zb.css": "ca292ca2e7d6202027f94697c282effeada707a7c7e33fc4a7e45518933a9213",
+    "apps/nr.js": "9f25ec6660416e9d5ad20dcddeb15cbce896ca0a3483f4c6f60922f652ec8fa5",
+    "apps/nr.css": "09b65654304c643e575d7f724d3c2dd39785bd94e307a377024ba9d991e030f0",
+    "apps/ep.js": "b9ee3396295051df4c33cc88c01019c84f846b2f0ec572eb775627b7a5e1a00a",
+    "apps/ep.css": "c15fde48e51571ca96d9e1d3a38841ed220ace916e50336c91233658e112e115",
+    "apps/mk.js": "c281508933d7fb46dfe9dd9aaeabc0ccd17b1025831f04a195551b348d34c14e",
+    "apps/mk.css": "7f185cc68dc424293bf7542ab06e693a4d34cc272960caab7c675658c85ea4fc",
+    "apps/dn.js": "62c7289a177f9133f90faed329cc5ec137f8fbe099cc838c9b62f0c2bd3f1cd2",
+    "apps/dn.css": "bda0842e782db247b3ebbe4b3ff4ad5b777cd68e591a6637ece155cf0a94a783",
+    "apps/paint.js": "8b4d100ed67af907e5df89a37cce1ec5d53da20b30da3ddd4d07ff02007ccf08",
+    "apps/paint.css": "59655f064cb5ab7c4d25a9fa9fb059981aca97fda29e1eba97cd50090b15e3f9",
+    "apps/diy.js": "23e060e9b41943ed3792707440ea11b6ca781a5a86de397759cd5a5c7c6c6782",
+    "apps/diy.css": "023bab840f28944f406233e140f783df735aeae38ba97390dcbe8308a2b75225",
+    "apps/cheat.js": "617935e2c43161646eea895b6b5644d2d527d80747549c25586b9aa752fc10c1",
+    "apps/cheat.css": "121171823a184b1c95d706afba4c0624611e58d1ab6aa5bc38c387efbcdff0bc"
+  }
+}
